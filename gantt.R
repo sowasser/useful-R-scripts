@@ -13,7 +13,7 @@ tasks <- tribble(
   "2020-07-01", "2020-08-01", "Topic 3", "Description 3",
 )
 
-# Convert data too long for ggplot
+# Convert data to long for ggplot
 tasks.long <- tasks %>%
   mutate(Start = ymd(Start),
          End = ymd(End)) %>%
