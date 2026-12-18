@@ -1,0 +1,18 @@
+Package: purpal
+Title: A Purple-First Colour Palette that Works for Colour-Vision Deficiency
+Version: 0.1.0
+Authors@R:
+    person("Sophia", "Wassermann", , "hi@sowasser.com", role = c("aut", "cre"))
+Description: An eight-colour categorical palette led by a soft purple, in
+    rainbow order, with ggplot2 colour and fill scales. Neighbouring colours
+    stay distinct under simulated protanopia and deuteranopia, and every
+    colour has at least 3:1 contrast against a white background.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    ggplot2 (>= 3.5.0)
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
